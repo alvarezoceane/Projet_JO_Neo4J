@@ -1,0 +1,70 @@
+
+CREATE (alice:User {first_name: "Alice", last_name: "Dupont", last_active: "2025-09-15"})
+CREATE (bob:User {first_name: "Bob", last_name: "Martin", last_active: "2025-09-14"})
+CREATE (charlie:User {first_name: "Charlie", last_name: "Durand", last_active: "2025-09-13"})
+CREATE (lea:User {first_name: "Lea", last_name: "Voisi", last_active: "2025-08-15"})
+
+
+
+CREATE (post1:Post {created_at: "2025-09-14", content: "Découvrez mon nouveau projet en NoSQL !"})
+CREATE (post2:Post {created_at: "2025-09-10", content: "Recherche un expert en Python pour mon équipe."})
+CREATE (post3:Post {created_at: "2025-09-15", content: "Nouvelle version de Neo4j en ligne"})
+CREATE (post4:Post {created_at: "2025-09-16", content: "RDV tech du 20/9"})
+CREATE (post5:Post {created_at: "2025-09-16", content: "Recherche un expert freelance en Neo4j pour gros projet data"})
+CREATE (post6:Post {created_at: "2025-09-23", content: "1er exemple de post"})
+
+
+CREATE (techcorp:Company {name: "TechCorp"})
+CREATE (innotech:Company {name: "InnoTech"})
+
+
+CREATE (job1:JobListing)
+CREATE (job2:JobListing)
+
+
+CREATE (python:Skill {skill: "Python"})
+CREATE (nosql:Skill {skill: "NoSQL"})
+CREATE (sql:Skill {skill: "SQL"})
+CREATE (java:Skill {skill: "Java"})
+
+
+
+
+CREATE (alice)-[:WRITES]->(post1)
+CREATE (alice)-[:WRITES]->(post3)
+CREATE (alice)-[:WRITES]->(post4)
+CREATE (alice)-[:COMMENTS {created_at: "2025-09-14"}]->(post2)
+
+
+CREATE (bob)-[:WRITES]->(post2)
+CREATE (bob)-[:WRITES]->(post5)
+CREATE (charlie)-[:COMMENTS {created_at: "2025-09-14"}]->(post1)
+
+CREATE (charlie)-[:WRITES]->(post6)
+
+
+CREATE (alice)-[:CONNECTS]->(bob)
+CREATE (alice)-[:CONNECTS]->(charlie)
+
+
+CREATE (lea)-[:FOLLOWS]->(alice)
+
+CREATE (alice)-[:FOLLOWS]->(techcorp)
+CREATE (lea)-[:FOLLOWS]->(innotech)
+
+
+CREATE (techcorp)-[:POSTS]->(job1)
+CREATE (innotech)-[:POSTS]->(job2)
+
+
+CREATE (job1)-[:REQUIRES]->(python)
+CREATE (job1)-[:REQUIRES]->(nosql)
+CREATE (job2)-[:REQUIRES]->(sql)
+
+
+CREATE (alice)-[:HAS]->(python)
+CREATE (alice)-[:HAS]->(nosql)
+CREATE (bob)-[:HAS]->(sql)
+CREATE (charlie)-[:HAS]->(python)
+CREATE (lea)-[:HAS]->(java)
+
