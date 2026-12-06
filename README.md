@@ -30,15 +30,21 @@ Packages : `google.colab`, `pandas`, `ast`, `matplotlib`, `matplotlib.pyplot`, `
 
 ```
 .
-├── code
-│   └── script.sql
 ├── data
-│   └── script_depart.sql
-├── Projet_M2_BD.pdf
+│   ├── Olympic_Athlete_Bio.csv
+│   ├── Olympic_Athlete_Event_Results.csv
+│   ├── Olympic_Games_Medal_Tally.csv
+│   ├── Olympic_Results.csv
+│   ├── Olympics_Country.csv
+│   └── Olympics_Games.csv
+├── PROJET_Neo4J.pdf
+├── rapport
+│   └── Rapport.pdf
 ├── README.md
-└── report
-    └── ALVAREZ_Oceane_BD_report.pdf
+└── scripts
+    ├── Importation.ipynb
+    └── Visualisation.ipynb
 ```
 
 # Outils utilisés :
-.
+Google Drive, Google Colab, Cypher, Neo4J
