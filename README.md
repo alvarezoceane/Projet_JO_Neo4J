@@ -9,6 +9,8 @@ Le graphe représente les éditions des Jeux, les villes organisatrices, les spo
 
 ![Image du graphe](rapport/graphe.png)
 
+Le projet s’intéressera aux jeux d’été des éditions de 2008 à 2020 pour éviter une surcharge du graphe.
+
 # Organisation du Git
 Ce git s'organise autour de quatre dossiers : 
 * Le répertoire `data` où se trouve les données (csv).
