@@ -5,7 +5,7 @@ ALVAREZ Océane
 
 Ce projet de l'UE "Gestion de données" a pour objectif de construire un graphe de connaissances (*Knowledge Graph*) sous `Neo4J` à partir de données relatives aux Jeux Olympiques.
 
-Le graphe représente les éditions des Jeux, les villes organisatrices, les sports, les disciplines, les épreuves, les athlètes, les pays, les médailles et les tweets associés et les hashtags.
+Le graphe représente les éditions des Jeux, les villes organisatrices, les sports, les disciplines, les épreuves, les athlètes, les pays, les médailles, les tweets associés et les hashtags.
 
 ![Image du graphe](rapport/graphe.png)
 
