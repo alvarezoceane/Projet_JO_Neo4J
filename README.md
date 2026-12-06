@@ -14,7 +14,7 @@ Le projet s’intéressera aux jeux d’été des éditions de 2008 à 2020 pour
 # Organisation du Git
 Ce git s'organise autour de quatre dossiers : 
 * Le répertoire `data` où se trouve les données (csv).
-* Le dossier `report` où le rapport de l'étude est présent.
+* Le dossier `rapport` où le rapport de l'étude est présent.
 * Le dossier `scripts` contenant les deux notebooks de la partie Modélisation et Visualisation. 
 
 
