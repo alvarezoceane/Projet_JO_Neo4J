@@ -53,4 +53,4 @@ Packages : `google.colab`, `pandas`, `ast`, `matplotlib`, `matplotlib.pyplot`, `
 ```
 
 # Outils utilisés :
-Google Drive, Google Colab, Cypher, Neo4J
+Google Drive, Google Colab, Cypher et Neo4J.
