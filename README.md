@@ -7,6 +7,8 @@ Ce projet de l'UE "Gestion de données" a pour objectif de construire un graphe 
 
 Le graphe représente les éditions des Jeux, les villes organisatrices, les sports, les disciplines, les épreuves, les athlètes, les pays, les médailles et les tweets associés et les hashtags.
 
+![Image du graphe](rapport/graphe.png)
+
 # Organisation du Git
 Ce git s'organise autour de quatre dossiers : 
 * Le répertoire `data` où se trouve les données (csv).
