@@ -20,7 +20,7 @@ Ce git s'organise autour de quatre dossiers :
 
 # Lancer l'analyse : 
 
-**Remarque** : Les notebooks ont été implémentés sur Google Colab en utilisant les csv stockés sur Google Drive et présents sur ce Git. Si vous souhaitez les réexécuter, il faudra adaptez les chemins des fichiers à votre environnement ou ajouter une cellule sur chaque notebook pour importer directement les scripts disponibles.
+**Remarque** : Les notebooks ont été implémentés sur Google Colab en utilisant les csv stockés sur Google Drive et présents sur ce Git. Ainsi que sur jupyter lab. Si vous souhaitez les réexécuter, il faudra adaptez les chemins des fichiers à votre environnement.
 
 Depuis la racine du dépot sous Jupyter notebook, Jupyterlab ou sur Google Colab, lancez les notebook dans l'ordre : 
 
